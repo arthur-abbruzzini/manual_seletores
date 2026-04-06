@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="lado-esquerdo">
+            <img src="logo.png" alt="logo" />
+        </div>
+
+        <div class="centro">
+            <h1>Manual de Seletores</h1>
+        </div>
+
+        <div class="lado-direito">
+            <nav>
+                <ul>
+                    <a href="#3"> Seletor de ID</a>
+                    <a href="#4">Combinadores</a>
+                    <a href="#5">Pseudo-classes</a>
+
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!--Caixa-1-->
+        <div class="flex-container">
+            <h2> 1. Seletor universal e seletor por tipo</h2>
+            <div class="flex-item">Todos os elementos da página também são afetados pelo seletor universal *, usado aqui
+                em ajustes gerais</div>
+            <pre><code>/* Seletor universal */
+* {
+  box-sizing: border-box;
+}
+
+p {
+  color: #334155;
+  line-height: 1.6;
+}</code></pre>
+
+
+        </div>
+
+        <br><br>
+        <!--Caixa-2-->
+        <div class="flex-container">
+            <h2> 2.Classe</h2>
+            <div class="flex-item">Outro elemento pode reutilizar a mesma classe.
+            </div>
+            <pre><code>.destaque {
+  background: #eff6ff;
+  border-left: 4px solid #2563eb;
+  font-weight: bold;
+}</code></pre>
+
+
+        </div>
+
+        <br><br>
+        <!--Caixa-3-->
+        <div class="flex-container" id="3">
+            <h2>3. Seletor de ID</h2>
+            <div class="flex-item">Este parágrafo usa o ID #aviso-unico.
+            </div>
+            <pre><code>#aviso-unico {
+  color: #8b0000;
+  font-style: italic;
+}</code></pre>
+
+
+        </div>
+        <br><br>
+        <!--Caixa-4-->
+        <div class="flex-container" id="4">
+            <h2>4. Combinadores</h2>
+            <div class="flex-item">O seletor nav a atinge os links a dentro de nav.
+            </div>
+            <pre><code>nav a {
+  text-decoration: none;
+  color: #1d4ed8;
+}</code></pre>
+            <h2>Filho direto</h2>
+            <div class="flex-item">O seletor ul.menu-filho > li pega apenas os li do primeiro nível.
+            </div>
+            <pre><code>ul.menu-filho > li {
+  background: #f8fafc;
+  padding: 6px;
+}</code></pre>
+
+
+
+        </div><br><br>
+        <!--Caixa-5-->
+        <div class="flex-container" id="5">
+            <h2>5. Pseudo-classes</h2>
+            <div class="flex-item">:hover e :focus
+            </div>
+            <pre><code>.botao-link:hover {
+  background: #1d4ed8;
+  color: white;
+}
+
+input:focus {
+  outline: 2px solid #2563eb;
+}</code></pre>
+
+
+        </div>
+        <br><br>
+    </main>
+
+    <footer>
+
+    </footer>
+</body>
+
+</html>
